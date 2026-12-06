@@ -1,0 +1,18 @@
+{
+  "id": "legal-reunion-cliente",
+  "version": 1,
+  "profesion": "legal",
+  "nombre": "Acta de reunión con cliente",
+  "descripcion": "Reunión de un abogado con su cliente: hechos, documentos, acuerdos y plazos.",
+  "contexto": "El documento es el acta interna de una reunión entre un despacho de abogados y su cliente. La leerá el abogado responsable del asunto y está sujeta a secreto profesional.",
+  "secciones": [
+    { "id": "datos", "titulo": "Datos de la reunión", "guia": "Fecha, lugar o medio y duración si se mencionan." },
+    { "id": "asistentes", "titulo": "Asistentes", "guia": "Nombre y papel de cada persona (cliente, abogado, otros)." },
+    { "id": "asunto", "titulo": "Asunto", "guia": "Materia y objeto de la consulta en una o dos frases." },
+    { "id": "hechos", "titulo": "Hechos expuestos por el cliente", "guia": "Relato del cliente en orden cronológico, con fechas e importes tal como los dice." },
+    { "id": "documentacion", "titulo": "Documentación", "guia": "Documentos aportados y documentos que faltan o se han pedido." },
+    { "id": "valoracion", "titulo": "Valoración y opciones comentadas", "guia": "Lo que el abogado explicó: opciones, riesgos y costes que se dijeron en la reunión." },
+    { "id": "acuerdos", "titulo": "Acuerdos", "guia": "Decisiones tomadas por el cliente o por el despacho." },
+    { "id": "plazos", "titulo": "Plazos y próximos pasos", "guia": "Cada tarea con responsable y fecha límite si se dijo." }
+  ]
+}

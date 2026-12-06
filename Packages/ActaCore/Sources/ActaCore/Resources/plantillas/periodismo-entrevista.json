@@ -1,0 +1,16 @@
+{
+  "id": "periodismo-entrevista",
+  "version": 1,
+  "profesion": "periodismo",
+  "nombre": "Resumen de entrevista",
+  "descripcion": "Entrevista periodística: temas, citas textuales y datos que hay que verificar.",
+  "contexto": "El documento es el resumen de trabajo de una entrevista periodística. Lo usará el periodista para escribir y verificar. Las citas deben ser literales y llevar su marca de tiempo; nunca reformules una cita.",
+  "secciones": [
+    { "id": "ficha", "titulo": "Ficha", "guia": "Entrevistado, cargo o papel, fecha y condiciones (on the record, off the record, sin atribución) si se mencionan." },
+    { "id": "contexto", "titulo": "Contexto", "guia": "De qué trata la entrevista y por qué es relevante el entrevistado, según lo que se dice." },
+    { "id": "temas", "titulo": "Temas tratados", "guia": "Cada tema en una viñeta con lo esencial de la respuesta." },
+    { "id": "citas", "titulo": "Citas textuales", "guia": "Frases literales destacables entre comillas, cada una con su marca de tiempo [mm:ss]." },
+    { "id": "verificar", "titulo": "Datos por verificar", "guia": "Cifras, fechas, nombres y afirmaciones que conviene comprobar con otras fuentes." },
+    { "id": "pendiente", "titulo": "Pendiente", "guia": "Documentos o contactos prometidos, preguntas sin respuesta y seguimiento." }
+  ]
+}

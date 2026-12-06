@@ -1,0 +1,13 @@
+[
+  { "nombre": "identicas", "referencia": "el contrato se firmó el lunes", "hipotesis": "el contrato se firmó el lunes", "quitarTildes": false, "sustituciones": 0, "borrados": 0, "inserciones": 0, "palabrasReferencia": 6 },
+  { "nombre": "mayusculas-puntuacion-y-tilde", "referencia": "El contrato, se firmó el LUNES.", "hipotesis": "el contrato se firmo el lunes", "quitarTildes": false, "sustituciones": 1, "borrados": 0, "inserciones": 0, "palabrasReferencia": 6 },
+  { "nombre": "mayusculas-puntuacion-sin-tildes", "referencia": "El contrato, se firmó el LUNES.", "hipotesis": "el contrato se firmo el lunes", "quitarTildes": true, "sustituciones": 0, "borrados": 0, "inserciones": 0, "palabrasReferencia": 6 },
+  { "nombre": "borrado-e-inserciones", "referencia": "la cuota asciende a tres mil euros", "hipotesis": "la cuota asciende tres mil euros al mes", "quitarTildes": false, "sustituciones": 0, "borrados": 1, "inserciones": 2, "palabrasReferencia": 7 },
+  { "nombre": "ambas-vacias", "referencia": "", "hipotesis": "", "quitarTildes": false, "sustituciones": 0, "borrados": 0, "inserciones": 0, "palabrasReferencia": 0 },
+  { "nombre": "referencia-vacia", "referencia": "", "hipotesis": "hola", "quitarTildes": false, "sustituciones": 0, "borrados": 0, "inserciones": 1, "palabrasReferencia": 0 },
+  { "nombre": "hipotesis-vacia", "referencia": "buenos días", "hipotesis": "", "quitarTildes": false, "sustituciones": 0, "borrados": 2, "inserciones": 0, "palabrasReferencia": 2 },
+  { "nombre": "enie-con-tildes", "referencia": "año", "hipotesis": "ano", "quitarTildes": false, "sustituciones": 1, "borrados": 0, "inserciones": 0, "palabrasReferencia": 1 },
+  { "nombre": "enie-sin-tildes", "referencia": "año", "hipotesis": "ano", "quitarTildes": true, "sustituciones": 0, "borrados": 0, "inserciones": 0, "palabrasReferencia": 1 },
+  { "nombre": "signos-espanoles", "referencia": "¿Qué día? —preguntó.", "hipotesis": "que dia pregunto", "quitarTildes": true, "sustituciones": 0, "borrados": 0, "inserciones": 0, "palabrasReferencia": 3 },
+  { "nombre": "numeros-y-saltos-de-linea", "referencia": "Artículo 25\nletra b", "hipotesis": "artículo 25 letra be", "quitarTildes": false, "sustituciones": 1, "borrados": 0, "inserciones": 0, "palabrasReferencia": 4 }
+]

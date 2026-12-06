@@ -1,0 +1,16 @@
+{
+  "id": "psicologia-nota-sesion",
+  "version": 1,
+  "profesion": "psicologia",
+  "nombre": "Nota de sesión",
+  "descripcion": "Nota clínica de una sesión de psicología con estructura SOAP.",
+  "contexto": "El documento es la nota clínica de una sesión de psicología, con estructura SOAP (subjetivo, objetivo, análisis, plan). La leerá solo el profesional. Contiene datos de salud: sé preciso y no añadas diagnósticos, escalas ni interpretaciones que el profesional no haya dicho.",
+  "secciones": [
+    { "id": "datos", "titulo": "Datos de la sesión", "guia": "Fecha, número de sesión y modalidad si se mencionan. Identifica al paciente solo como lo nombre el profesional." },
+    { "id": "subjetivo", "titulo": "Subjetivo", "guia": "Lo que relata el paciente: motivo, estado de ánimo, acontecimientos desde la última sesión, en sus palabras cuando sea relevante." },
+    { "id": "objetivo", "titulo": "Objetivo", "guia": "Lo que el profesional observa o mide durante la sesión, solo si lo verbaliza." },
+    { "id": "analisis", "titulo": "Análisis", "guia": "Valoración que hace el profesional en voz alta: avances, dificultades, hipótesis. Sin añadir nada propio." },
+    { "id": "riesgo", "titulo": "Indicadores de riesgo", "guia": "Cualquier mención a autolesiones, ideación suicida, violencia o consumo, con cita literal y marca de tiempo. Si no se menciona nada, No consta." },
+    { "id": "plan", "titulo": "Plan", "guia": "Tareas para casa, técnicas acordadas, próxima cita y derivaciones." }
+  ]
+}

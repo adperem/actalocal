@@ -1,0 +1,30 @@
+# Proyecto generado por XcodeGen
+*.xcodeproj/
+*.xcworkspace/
+!Packages/**/*.xcworkspace/
+
+# Xcode y SwiftPM
+DerivedData/
+.build/
+.swiftpm/
+*.xcresult
+xcuserdata/
+
+# Batería de pruebas: audios, modelos, binarios y salidas no se versionan
+bench/datos/
+bench/modelos/
+bench/bin/
+bench/salidas/
+
+# Sistema
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Secretos (nunca en el repositorio)
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision

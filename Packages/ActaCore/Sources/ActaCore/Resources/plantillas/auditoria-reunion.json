@@ -1,0 +1,17 @@
+{
+  "id": "auditoria-reunion",
+  "version": 1,
+  "profesion": "auditoria",
+  "nombre": "Acta de reunión de auditoría",
+  "descripcion": "Reunión de auditoría: alcance, evidencias, hallazgos y acciones con responsable y fecha.",
+  "contexto": "El documento es el acta de una reunión de auditoría (de cuentas, interna, de cumplimiento o de sistemas). La leerá el equipo auditor y puede formar parte de los papeles de trabajo.",
+  "secciones": [
+    { "id": "datos", "titulo": "Datos de la reunión", "guia": "Fecha, entidad auditada, tipo de auditoría y periodo si se mencionan." },
+    { "id": "asistentes", "titulo": "Asistentes", "guia": "Nombre, organización y papel de cada persona." },
+    { "id": "alcance", "titulo": "Alcance y objetivos", "guia": "Áreas, procesos o controles revisados en la reunión." },
+    { "id": "evidencias", "titulo": "Evidencias revisadas o solicitadas", "guia": "Documentos, registros o muestras comentados, indicando cuáles se han entregado y cuáles faltan." },
+    { "id": "hallazgos", "titulo": "Hallazgos", "guia": "Cada hallazgo con su descripción, el criterio incumplido si se dice y la respuesta de la entidad." },
+    { "id": "riesgos", "titulo": "Riesgos señalados", "guia": "Riesgos e impacto tal como se comentaron, sin calificarlos por tu cuenta." },
+    { "id": "acciones", "titulo": "Acciones acordadas", "guia": "Cada acción con responsable y fecha comprometida." }
+  ]
+}
