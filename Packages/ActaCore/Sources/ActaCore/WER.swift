@@ -10,17 +10,22 @@ public enum NormalizadorTexto {
     public static func palabras(_ texto: String, quitarTildes: Bool = false) -> [String] {
         var base = texto.precomposedStringWithCanonicalMapping.lowercased()
         if quitarTildes {
-            base = String(String.UnicodeScalarView(
-                base.decomposedStringWithCanonicalMapping.unicodeScalars.filter {
-                    $0.properties.generalCategory != .nonspacingMark
-                }
-            ))
+            base = sinTildes(base)
         }
         var limpio = String.UnicodeScalarView()
         for escalar in base.unicodeScalars {
             limpio.append(esLetraONumero(escalar) ? escalar : " ")
         }
         return String(limpio).split(whereSeparator: \.isWhitespace).map(String.init)
+    }
+
+    /// Quita tildes y diéresis (y la virgulilla de la eñe): descompone en NFD y elimina las marcas.
+    public static func sinTildes(_ texto: String) -> String {
+        String(String.UnicodeScalarView(
+            texto.decomposedStringWithCanonicalMapping.unicodeScalars.filter {
+                $0.properties.generalCategory != .nonspacingMark
+            }
+        ))
     }
 
     static func esLetraONumero(_ escalar: Unicode.Scalar) -> Bool {

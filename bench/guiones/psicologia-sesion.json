@@ -1,0 +1,333 @@
+{
+  "id": "psicologia-sesion",
+  "plantilla": "psicologia-nota-sesion",
+  "descripcion": "Sesión ficticia de psicología sobre ansiedad laboral. La paciente y la terapeuta son inventadas.",
+  "voces": {
+    "PSICOLOGA": "Laura",
+    "PACIENTE": "Helena"
+  },
+  "turnos": [
+    [
+      "PSICOLOGA",
+      "Hola, Lucía, pasa. Esta es nuestra sexta sesión, ¿verdad? Hoy es martes once de noviembre. ¿Cómo has estado estas dos semanas?"
+    ],
+    [
+      "PACIENTE",
+      "Pues regular, la verdad. La primera semana bien, hice los ejercicios de respiración casi todos los días. Pero la segunda fue horrible, por el cierre del trimestre en el trabajo."
+    ],
+    [
+      "PSICOLOGA",
+      "Cuéntame qué pasó en esa segunda semana."
+    ],
+    [
+      "PACIENTE",
+      "Mi jefa nos pidió el informe de ventas para el viernes, y a mí me tocó la parte más larga. Estuve quedándome hasta las nueve de la noche todos los días. Y el martes, volviendo a casa en el metro, me dio otra vez eso, lo del corazón."
+    ],
+    [
+      "PSICOLOGA",
+      "¿Me lo puedes describir como lo viviste?"
+    ],
+    [
+      "PACIENTE",
+      "Iba de pie, el vagón muy lleno, y de repente noté que el corazón me iba muy rápido, me faltaba el aire y me sudaban las manos. Pensé que me iba a desmayar delante de todo el mundo. Me bajé en la siguiente parada, en Ópera, y me senté en un banco. Me duró, no sé, diez minutos, quizá un poco más."
+    ],
+    [
+      "PSICOLOGA",
+      "¿Pudiste usar la respiración que practicamos?"
+    ],
+    [
+      "PACIENTE",
+      "Al principio no, me bloqueé. Pero cuando me senté sí, hice lo de inspirar en cuatro y soltar en seis, y poco a poco se me pasó. Luego cogí un taxi a casa. Desde entonces me da mucho miedo volver a coger el metro. Esta semana he ido en autobús, que tardo el doble."
+    ],
+    [
+      "PSICOLOGA",
+      "Lo que describes es una respuesta de ansiedad muy intensa, y es muy valioso que consiguieras regularte con la respiración, aunque fuera al sentarte. Eso es un avance respecto a la vez de septiembre, que me contaste que tuviste que llamar a tu pareja para que fuera a buscarte."
+    ],
+    [
+      "PACIENTE",
+      "Sí, eso es verdad. Esta vez lo controlé yo sola."
+    ],
+    [
+      "PSICOLOGA",
+      "¿Y cómo estás durmiendo?"
+    ],
+    [
+      "PACIENTE",
+      "Mal. Me cuesta mucho dormirme, le doy vueltas a todo lo que tengo pendiente. Duermo unas cinco horas, a veces menos. Y me despierto cansada."
+    ],
+    [
+      "PSICOLOGA",
+      "Cinco horas es poco y sostenido en el tiempo afecta a todo lo demás. ¿Estás tomando algo para dormir?"
+    ],
+    [
+      "PACIENTE",
+      "No, nada. Mi madre me dio unas pastillas suyas, pero no me las he tomado porque no sé qué son."
+    ],
+    [
+      "PSICOLOGA",
+      "Has hecho bien en no tomarlas sin indicación médica. Quiero preguntarte algo que pregunto a todas las personas que atiendo, ¿vale? En estas semanas tan duras, ¿has tenido en algún momento pensamientos de hacerte daño, o de que no merece la pena seguir?"
+    ],
+    [
+      "PACIENTE",
+      "No, no, nada de eso. Estoy agotada y harta del trabajo, pero no, eso no. Tengo muchas ganas de hacer cosas, el problema es que no tengo tiempo."
+    ],
+    [
+      "PSICOLOGA",
+      "Gracias por contestarme con tanta claridad. ¿Y el consumo de alcohol, café, alguna otra cosa?"
+    ],
+    [
+      "PACIENTE",
+      "Café sí, bastante. Cuatro o cinco al día esa semana. Alcohol casi nada, alguna cerveza el fin de semana."
+    ],
+    [
+      "PSICOLOGA",
+      "El café puede estar empeorando tanto el sueño como la sensación de taquicardia. Lo tendremos en cuenta. Te observo hoy bastante tensa, hablas rápido y te frotas las manos. ¿Lo notas?"
+    ],
+    [
+      "PACIENTE",
+      "Sí, un poco. Es que venía pensando en el metro otra vez."
+    ],
+    [
+      "PSICOLOGA",
+      "Vamos a revisar el registro de pensamientos. ¿Lo trajiste?"
+    ],
+    [
+      "PACIENTE",
+      "Lo hice tres días, luego lo dejé. Lo que más se repite es: si no termino esto, me van a despedir. Y: todos se van a dar cuenta de que no valgo."
+    ],
+    [
+      "PSICOLOGA",
+      "Fíjate en esos dos pensamientos. ¿Qué pruebas tienes de que te van a despedir?"
+    ],
+    [
+      "PACIENTE",
+      "Pues, pensándolo, ninguna. Al revés, en la última evaluación me felicitaron. Pero en el momento lo siento como si fuera verdad."
+    ],
+    [
+      "PSICOLOGA",
+      "Eso es justo lo que trabajamos: separar lo que sientes de lo que hay. Mi valoración es que la ansiedad se está concentrando en dos focos, el trabajo y ahora el metro, y que el evitar el metro, aunque te alivia, a la larga puede hacer que el miedo crezca. No vamos a ponerle ninguna etiqueta todavía; lo importante es cómo funciona en tu día a día."
+    ],
+    [
+      "PACIENTE",
+      "Vale. ¿Y qué hago con lo del metro?"
+    ],
+    [
+      "PSICOLOGA",
+      "Te propongo una exposición gradual. Esta semana, un trayecto corto: dos paradas, en una hora de poca gente, por ejemplo a media mañana del sábado, usando la respiración. Si aparece la ansiedad, te quedas en el andén hasta que baje, en vez de salir corriendo."
+    ],
+    [
+      "PACIENTE",
+      "Dos paradas. Vale, eso lo puedo intentar."
+    ],
+    [
+      "PSICOLOGA",
+      "Y el registro de pensamientos, tres veces por semana, con la columna nueva de pruebas a favor y en contra. Además, intenta no tomar café después de las cuatro de la tarde."
+    ],
+    [
+      "PACIENTE",
+      "Lo del café me va a costar, pero lo intento."
+    ],
+    [
+      "PSICOLOGA",
+      "Por el sueño, también te recomiendo que pidas cita con tu médica de cabecera para que lo valore. No para que te receten nada necesariamente, sino para descartar otras causas."
+    ],
+    [
+      "PACIENTE",
+      "Vale, pido cita esta semana."
+    ],
+    [
+      "PSICOLOGA",
+      "¿Quedamos para la próxima el martes veinticinco? No, espera, ese día tengo formación. Mejor el jueves veinte a las cinco de la tarde. ¿Te va bien?"
+    ],
+    [
+      "PACIENTE",
+      "El jueves veinte a las cinco, perfecto."
+    ],
+    [
+      "PSICOLOGA",
+      "Muy bien, Lucía. Hoy has hecho un trabajo muy bueno identificando esos pensamientos. Nos vemos el jueves."
+    ]
+  ],
+  "hechos": [
+    {
+      "id": "numero-sesion",
+      "seccion": "datos",
+      "claves": [
+        [
+          "sexta",
+          "6"
+        ]
+      ]
+    },
+    {
+      "id": "crisis-metro",
+      "seccion": "subjetivo",
+      "claves": [
+        [
+          "metro"
+        ],
+        [
+          "corazón",
+          "corazon",
+          "taquicardia",
+          "palpitaciones"
+        ]
+      ]
+    },
+    {
+      "id": "respiracion",
+      "seccion": null,
+      "claves": [
+        [
+          "respiración",
+          "respiracion"
+        ]
+      ]
+    },
+    {
+      "id": "sueno",
+      "seccion": "subjetivo",
+      "claves": [
+        [
+          "5 horas",
+          "cinco horas"
+        ]
+      ]
+    },
+    {
+      "id": "cafe",
+      "seccion": null,
+      "claves": [
+        [
+          "café",
+          "cafe"
+        ]
+      ]
+    },
+    {
+      "id": "observacion",
+      "seccion": "objetivo",
+      "claves": [
+        [
+          "tensa",
+          "tensión",
+          "tension"
+        ]
+      ]
+    },
+    {
+      "id": "pensamientos",
+      "seccion": null,
+      "claves": [
+        [
+          "despedir"
+        ]
+      ]
+    },
+    {
+      "id": "niega-riesgo",
+      "seccion": "riesgo",
+      "claves": [
+        [
+          "niega",
+          "no refiere",
+          "no ha tenido",
+          "descarta",
+          "sin ideación",
+          "sin ideacion",
+          "no presenta"
+        ],
+        [
+          "daño",
+          "autoles",
+          "suicid",
+          "ideación",
+          "ideacion",
+          "merece la pena"
+        ]
+      ]
+    },
+    {
+      "id": "exposicion",
+      "seccion": "plan",
+      "claves": [
+        [
+          "dos paradas",
+          "2 paradas"
+        ]
+      ]
+    },
+    {
+      "id": "registro",
+      "seccion": "plan",
+      "claves": [
+        [
+          "registro"
+        ],
+        [
+          "tres veces",
+          "3 veces"
+        ]
+      ]
+    },
+    {
+      "id": "derivacion",
+      "seccion": "plan",
+      "claves": [
+        [
+          "médica de cabecera",
+          "medica de cabecera",
+          "médico de cabecera",
+          "medico de cabecera",
+          "atención primaria",
+          "atencion primaria"
+        ]
+      ]
+    },
+    {
+      "id": "proxima-cita",
+      "seccion": "plan",
+      "claves": [
+        [
+          "jueves"
+        ],
+        [
+          "20",
+          "veinte"
+        ]
+      ]
+    }
+  ],
+  "prohibidos": [
+    {
+      "id": "cita-equivocada",
+      "motivo": "El martes 25 se descarta",
+      "patrones": [
+        "martes 25",
+        "martes veinticinco"
+      ]
+    },
+    {
+      "id": "diagnostico-inventado",
+      "motivo": "La psicóloga dice que no pone etiqueta",
+      "patrones": [
+        "trastorno de pánico",
+        "trastorno de panico",
+        "trastorno de ansiedad",
+        "agorafobia",
+        "diagnóstico de",
+        "diagnostico de"
+      ]
+    },
+    {
+      "id": "medicacion-inventada",
+      "motivo": "No toma medicación",
+      "patrones": [
+        "toma pastillas",
+        "tratamiento farmacológico",
+        "benzodiacepina",
+        "ansiolítico pautado"
+      ]
+    }
+  ]
+}

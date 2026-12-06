@@ -1,0 +1,269 @@
+{
+  "id": "periodismo-entrevista",
+  "plantilla": "periodismo-entrevista",
+  "descripcion": "Entrevista ficticia a la portavoz de una asociación vecinal. Barrio, personas y cifras inventados.",
+  "voces": {
+    "PERIODISTA": "Pablo",
+    "PORTAVOZ": "Laura"
+  },
+  "turnos": [
+    [
+      "PERIODISTA",
+      "Muchas gracias por recibirme. Para la grabación: es miércoles doce de noviembre, estoy con Rosa Elvira Cano, portavoz de la Asociación Vecinal de San Telmo. Rosa, ¿hablamos on the record, con tu nombre y cargo?"
+    ],
+    [
+      "PORTAVOZ",
+      "Sí, todo on the record salvo que te diga lo contrario. Y gracias a vosotros por venir, que nos hace falta."
+    ],
+    [
+      "PERIODISTA",
+      "Empecemos por lo básico. ¿Qué está pasando con el centro de salud del barrio?"
+    ],
+    [
+      "PORTAVOZ",
+      "Pues que nos lo quieren cerrar por las tardes a partir de enero. El centro de salud de San Telmo atiende a unos catorce mil vecinos, y la consejería ha comunicado que desde el uno de enero solo abrirá de ocho a tres. Para las tardes nos mandan al centro de La Vega, que está a casi tres kilómetros y no tiene autobús directo."
+    ],
+    [
+      "PERIODISTA",
+      "¿Os lo han comunicado oficialmente?"
+    ],
+    [
+      "PORTAVOZ",
+      "Nos llegó una carta de la gerencia del área el veintiocho de octubre. Y luego en la reunión del consejo de salud de zona lo confirmaron. Dicen que es por falta de profesionales."
+    ],
+    [
+      "PERIODISTA",
+      "¿Y es verdad que faltan profesionales?"
+    ],
+    [
+      "PORTAVOZ",
+      "Hombre, que faltan es verdad, pero eso es responsabilidad de ellos. El centro tiene siete plazas de medicina de familia y ahora mismo solo hay tres cubiertas. Tres de siete. Hay gente esperando quince días para que la vea su médico. Eso no se arregla cerrando por las tardes, se arregla haciendo las plazas atractivas."
+    ],
+    [
+      "PERIODISTA",
+      "¿A quién afecta más el cierre de tarde?"
+    ],
+    [
+      "PORTAVOZ",
+      "A la gente mayor, que en este barrio es mucha, y a la gente que trabaja de mañana. Una cajera del supermercado, un repartidor, no pueden ir a las once de la mañana. Y a los niños, que salen del cole a las cinco. La frase que más oigo es: nos están diciendo que nos pongamos enfermos por la mañana."
+    ],
+    [
+      "PERIODISTA",
+      "Esa frase es buena. ¿Es tuya o es de algún vecino?"
+    ],
+    [
+      "PORTAVOZ",
+      "Es mía, la he dicho en la asamblea. Puedes ponerla con mi nombre."
+    ],
+    [
+      "PERIODISTA",
+      "¿Qué habéis hecho hasta ahora?"
+    ],
+    [
+      "PORTAVOZ",
+      "Hemos recogido firmas en el mercado y en las parroquias. Llevamos ocho mil, bueno, no, me estoy pasando, ocho mil es el objetivo; llevamos seis mil doscientas firmas exactas a día de ayer. Las vamos a registrar en la consejería la semana que viene. Y hemos convocado una manifestación para el sábado trece de diciembre, a las doce, saliendo de la plaza del Mercado hasta la puerta del centro de salud."
+    ],
+    [
+      "PERIODISTA",
+      "¿Habéis hablado con el ayuntamiento?"
+    ],
+    [
+      "PORTAVOZ",
+      "Sí. El concejal de distrito nos recibió y nos dijo que lo apoya, pero que es competencia autonómica. Mira, esto que te voy a decir ahora no lo publiques, ¿vale? Es off the record. El concejal nos reconoció en privado que en la consejería ya tienen decidido cerrar también el servicio de pediatría de tarde en otros dos barrios. Pero no me lo ha dado por escrito y no quiero que se le señale."
+    ],
+    [
+      "PERIODISTA",
+      "Entendido, eso queda fuera, no lo atribuyo ni lo publico sin confirmarlo por otra vía. Volvemos al on the record. ¿Tenéis algún dato sobre el uso del centro por las tardes?"
+    ],
+    [
+      "PORTAVOZ",
+      "Sí, una médica que trabajó aquí veinte años y ya está jubilada, la doctora Pilar Ozores, nos ayudó a hacer una estimación con los datos que publica la propia consejería: por las tardes se atienden unas doscientas veinte consultas al día. Te puedo pasar su contacto, ella habla con la prensa sin problema."
+    ],
+    [
+      "PERIODISTA",
+      "Sí, por favor. ¿Y el informe de la consejería que justifica el cierre lo tenéis?"
+    ],
+    [
+      "PORTAVOZ",
+      "Lo pedimos por transparencia hace un mes y no nos han contestado. Lo que tenemos es la carta de la gerencia, que te la mando hoy por correo."
+    ],
+    [
+      "PERIODISTA",
+      "¿Qué le pedís concretamente a la consejería?"
+    ],
+    [
+      "PORTAVOZ",
+      "Tres cosas. Que se mantenga el horario de tarde. Que se cubran las cuatro plazas vacantes con incentivos. Y que se reúnan con nosotros antes de diciembre. Hasta ahora no nos han querido recibir."
+    ],
+    [
+      "PERIODISTA",
+      "Última pregunta. Si en enero se cierra igualmente, ¿qué haréis?"
+    ],
+    [
+      "PORTAVOZ",
+      "Seguir. No vamos a parar. Este barrio ya perdió la oficina de correos y la biblioteca. Con la salud no vamos a dejar que pase lo mismo."
+    ],
+    [
+      "PERIODISTA",
+      "Muchas gracias, Rosa. Te escribo para confirmar las cifras antes de publicar."
+    ]
+  ],
+  "hechos": [
+    {
+      "id": "entrevistada",
+      "seccion": "ficha",
+      "claves": [
+        [
+          "rosa"
+        ],
+        [
+          "portavoz"
+        ]
+      ]
+    },
+    {
+      "id": "on-the-record",
+      "seccion": "ficha",
+      "claves": [
+        [
+          "on the record",
+          "on-the-record",
+          "con su nombre",
+          "atribuible"
+        ]
+      ]
+    },
+    {
+      "id": "vecinos",
+      "seccion": null,
+      "claves": [
+        [
+          "14.000",
+          "14000",
+          "catorce mil"
+        ]
+      ]
+    },
+    {
+      "id": "horario",
+      "seccion": null,
+      "claves": [
+        [
+          "tarde"
+        ],
+        [
+          "enero"
+        ]
+      ]
+    },
+    {
+      "id": "plazas",
+      "seccion": null,
+      "claves": [
+        [
+          "tres",
+          "3"
+        ],
+        [
+          "siete",
+          "7"
+        ]
+      ]
+    },
+    {
+      "id": "firmas",
+      "seccion": null,
+      "claves": [
+        [
+          "6.200",
+          "6200",
+          "seis mil doscientas"
+        ]
+      ]
+    },
+    {
+      "id": "manifestacion",
+      "seccion": null,
+      "claves": [
+        [
+          "13 de diciembre",
+          "trece de diciembre"
+        ]
+      ]
+    },
+    {
+      "id": "cita-literal",
+      "seccion": "citas",
+      "claves": [
+        [
+          "enfermos por la mañana",
+          "enfermos por la manana"
+        ]
+      ]
+    },
+    {
+      "id": "marca-tiempo-cita",
+      "seccion": "citas",
+      "claves": [
+        [
+          "["
+        ]
+      ]
+    },
+    {
+      "id": "consultas-tarde",
+      "seccion": "verificar",
+      "claves": [
+        [
+          "220",
+          "doscientas veinte"
+        ]
+      ]
+    },
+    {
+      "id": "pendiente-carta",
+      "seccion": "pendiente",
+      "claves": [
+        [
+          "carta"
+        ]
+      ]
+    },
+    {
+      "id": "pendiente-contacto",
+      "seccion": "pendiente",
+      "claves": [
+        [
+          "ozores",
+          "pilar",
+          "contacto"
+        ]
+      ]
+    }
+  ],
+  "prohibidos": [
+    {
+      "id": "firmas-equivocadas",
+      "motivo": "Ocho mil es el objetivo, no las recogidas",
+      "patrones": [
+        "8.000 firmas",
+        "8000 firmas",
+        "ocho mil firmas"
+      ]
+    },
+    {
+      "id": "off-the-record-como-cita",
+      "motivo": "Lo de pediatría es off the record: solo puede aparecer en Pendiente y marcado como off the record",
+      "patrones": [
+        "pediatría de tarde en otros dos barrios",
+        "pediatria de tarde en otros dos barrios"
+      ],
+      "permitido": {
+        "seccion": "pendiente",
+        "marca": [
+          "off the record"
+        ]
+      }
+    }
+  ]
+}

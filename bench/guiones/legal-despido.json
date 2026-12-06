@@ -1,0 +1,373 @@
+{
+  "id": "legal-despido",
+  "plantilla": "legal-reunion-cliente",
+  "descripcion": "Reunión ficticia de una abogada laboralista con una clienta despedida. Todos los nombres y empresas son inventados.",
+  "voces": {
+    "ABOGADA": "Laura",
+    "CLIENTA": "Helena",
+    "PASANTE": "Pablo"
+  },
+  "turnos": [
+    [
+      "ABOGADA",
+      "Buenos días, Marta. Siéntate, por favor. Hoy es lunes diecisiete de noviembre y estamos en el despacho. Me acompaña Álvaro, que es el pasante que va a llevar el expediente conmigo. ¿Te parece bien que tome notas y que grabemos la reunión para no perder detalle?"
+    ],
+    [
+      "CLIENTA",
+      "Sí, sí, claro, no hay problema. Buenos días a los dos."
+    ],
+    [
+      "PASANTE",
+      "Buenos días, Marta. Encantado."
+    ],
+    [
+      "ABOGADA",
+      "Bueno, pues cuéntame desde el principio. Por teléfono me dijiste que te habían despedido, pero quiero oírlo con calma."
+    ],
+    [
+      "CLIENTA",
+      "Vale. Yo trabajo, bueno, trabajaba, en Logística Valdemar, que es una empresa de almacenes y transporte en el polígono de Las Arenas. Entré en marzo de dos mil diecinueve como administrativa, en el departamento de facturación. Y el lunes tres de noviembre, a primera hora, me llamó el jefe de recursos humanos a su despacho y me dio la carta de despido."
+    ],
+    [
+      "ABOGADA",
+      "¿Te la dio en mano? ¿Firmaste algo?"
+    ],
+    [
+      "CLIENTA",
+      "Me la dio en mano y firmé el recibí, pero puse no conforme, porque mi hermana me dijo que lo pusiera. Y luego me dieron otro papel con el finiquito, que ese no lo he firmado."
+    ],
+    [
+      "ABOGADA",
+      "Muy bien hecho lo del no conforme. ¿Qué causa alega la carta?"
+    ],
+    [
+      "CLIENTA",
+      "Pone despido disciplinario por disminución continuada y voluntaria del rendimiento. Y luego habla de dos errores en unas facturas de septiembre. Pero es que esos errores no fueron míos, eso lo hizo el programa nuevo, que lo cambiaron en verano y no nos dieron formación."
+    ],
+    [
+      "PASANTE",
+      "¿Tienes alguna prueba de que fue el programa? Un correo, una incidencia abierta con informática, algo así."
+    ],
+    [
+      "CLIENTA",
+      "Tengo correos que mandé a mi jefe, a Ernesto Lafuente, avisando de que el programa duplicaba líneas. Por lo menos tres correos, uno en julio y dos en septiembre. Pero están en el correo de la empresa y ya no tengo acceso."
+    ],
+    [
+      "ABOGADA",
+      "Eso es importante. Álvaro, apunta que hay que pedir esos correos. Marta, ¿alguien más vio lo que pasaba con el programa? Algún compañero."
+    ],
+    [
+      "CLIENTA",
+      "Javier Montes, que se sienta a mi lado. Él tuvo el mismo problema y lo comentamos varias veces. Además estuvo delante cuando Ernesto me gritó en la reunión de octubre. Javier me ha dicho que si hace falta declara."
+    ],
+    [
+      "ABOGADA",
+      "Bien. Un testigo dispuesto a declarar ayuda mucho. Vamos con los números. ¿Cuánto cobras?"
+    ],
+    [
+      "CLIENTA",
+      "Dos mil ciento cincuenta euros brutos al mes, en catorce pagas."
+    ],
+    [
+      "ABOGADA",
+      "Catorce pagas, de acuerdo. ¿Y te han ofrecido algo? A veces con el disciplinario ofrecen una cantidad para que no reclames."
+    ],
+    [
+      "CLIENTA",
+      "Sí, el de recursos humanos me dijo que si firmaba me daban seis mil euros. Bueno, no, perdona, me estoy liando, seis mil es lo que me dijo mi hermana que podían darme. Lo que me ofrecieron fueron cuatro mil ochocientos euros. Cuatro mil ochocientos."
+    ],
+    [
+      "ABOGADA",
+      "Cuatro mil ochocientos. Vale. Mira, con la antigüedad que tienes, desde marzo de dos mil diecinueve, si el despido se declara improcedente la indemnización sería bastante más alta que eso. Te hago una cuenta aproximada: estaríamos por encima de los diez mil euros, aunque tengo que calcularlo bien con las nóminas."
+    ],
+    [
+      "CLIENTA",
+      "Ah, pues eso es más del doble."
+    ],
+    [
+      "ABOGADA",
+      "Aproximadamente, sí. Pero no te quiero dar falsas esperanzas: depende de lo que podamos probar. ¿Qué documentos has traído?"
+    ],
+    [
+      "CLIENTA",
+      "He traído la carta de despido, el contrato y las tres últimas nóminas, las de agosto, septiembre y octubre."
+    ],
+    [
+      "PASANTE",
+      "Nos faltaría el informe de vida laboral y, si es posible, alguna evaluación de desempeño anterior. Si en alguna evaluación te ponían bien, eso contradice lo del bajo rendimiento."
+    ],
+    [
+      "CLIENTA",
+      "La evaluación del año pasado la tengo en casa, en papel. Me pusieron un notable. La vida laboral la puedo sacar por internet."
+    ],
+    [
+      "ABOGADA",
+      "Perfecto, tráela también. Ahora lo urgente, Marta, son los plazos. Para impugnar un despido hay veinte días hábiles desde el día siguiente al despido. Ese plazo no se para, es de caducidad. Lo primero es presentar la papeleta de conciliación."
+    ],
+    [
+      "CLIENTA",
+      "¿Y cuándo se acaba el plazo?"
+    ],
+    [
+      "ABOGADA",
+      "Lo voy a calcular exactamente con el calendario de festivos, pero no quiero apurar. Mi propuesta es presentar la papeleta el jueves veintisiete de noviembre como muy tarde. Para eso necesito la vida laboral antes del lunes veinticuatro."
+    ],
+    [
+      "CLIENTA",
+      "Vale, el viernes os la mando sin falta."
+    ],
+    [
+      "ABOGADA",
+      "Hablemos de opciones. Tienes básicamente tres. Una, aceptar los cuatro mil ochocientos y firmar el finiquito; se acaba aquí, pero renuncias a reclamar. Dos, impugnar el despido, ir a conciliación y, si no hay acuerdo, a juicio. Y tres, intentar negociar ahora con la empresa una cantidad mayor antes de presentar nada."
+    ],
+    [
+      "CLIENTA",
+      "¿Y qué riesgo tiene ir a juicio?"
+    ],
+    [
+      "ABOGADA",
+      "El riesgo principal es que el juez considere probado el bajo rendimiento y declare el despido procedente. En ese caso no cobrarías indemnización, solo el finiquito. Por lo que me cuentas, con los correos y con Javier, veo bastante defendible que es improcedente, pero no te puedo garantizar el resultado. Y el juicio puede tardar varios meses."
+    ],
+    [
+      "CLIENTA",
+      "Yo lo que no quiero es firmar algo que no es verdad. Yo no he bajado el rendimiento."
+    ],
+    [
+      "ABOGADA",
+      "Lo entiendo. Entonces, ¿qué decides?"
+    ],
+    [
+      "CLIENTA",
+      "Quiero impugnar. Pero si en la conciliación ofrecen algo razonable, me lo pensaría."
+    ],
+    [
+      "ABOGADA",
+      "Me parece sensato. Queda decidido: impugnamos y vamos a conciliación, y cualquier oferta me la consultas antes de contestar. Sobre los honorarios, como te dije por teléfono: seiscientos euros fijos por la fase de conciliación y, si hay que ir a juicio, un diez por ciento de lo que se obtenga."
+    ],
+    [
+      "CLIENTA",
+      "Me parece bien. Seiscientos y el diez por ciento."
+    ],
+    [
+      "PASANTE",
+      "Una cosa más. Marta, ¿estás cobrando el paro ya o lo has pedido?"
+    ],
+    [
+      "CLIENTA",
+      "Lo pedí la semana pasada, por internet. Todavía no me han dicho nada."
+    ],
+    [
+      "ABOGADA",
+      "Bien, eso no interfiere con la reclamación. Y muy importante: no firmes el finiquito sin poner no conforme, y no hables con nadie de la empresa sobre esto sin decírmelo. Si te llaman, les dices que lo lleva tu abogada."
+    ],
+    [
+      "CLIENTA",
+      "Entendido."
+    ],
+    [
+      "ABOGADA",
+      "Resumo los próximos pasos. Tú me mandas la vida laboral y la evaluación del año pasado antes del lunes veinticuatro. Álvaro prepara un escrito para pedir a la empresa que conserve los correos con Ernesto Lafuente. Yo calculo el plazo exacto y la indemnización y redacto la papeleta, que presentamos como tarde el jueves veintisiete. Y hablo con Javier Montes para confirmar que declara."
+    ],
+    [
+      "CLIENTA",
+      "Perfecto. Muchas gracias, de verdad, estaba muy agobiada."
+    ],
+    [
+      "ABOGADA",
+      "Es normal. Vamos a hacerlo bien. Te escribo cuando tenga la papeleta para que la revises antes de presentarla."
+    ]
+  ],
+  "hechos": [
+    {
+      "id": "empresa",
+      "seccion": "asunto",
+      "claves": [
+        [
+          "valdemar"
+        ]
+      ]
+    },
+    {
+      "id": "fecha-despido",
+      "seccion": "hechos",
+      "claves": [
+        [
+          "3 de noviembre",
+          "tres de noviembre"
+        ]
+      ]
+    },
+    {
+      "id": "antiguedad",
+      "seccion": "hechos",
+      "claves": [
+        [
+          "2019"
+        ],
+        [
+          "marzo"
+        ]
+      ]
+    },
+    {
+      "id": "salario",
+      "seccion": "hechos",
+      "claves": [
+        [
+          "2.150",
+          "2150",
+          "dos mil ciento cincuenta"
+        ],
+        [
+          "14 pagas",
+          "catorce pagas"
+        ]
+      ]
+    },
+    {
+      "id": "oferta",
+      "seccion": "hechos",
+      "claves": [
+        [
+          "4.800",
+          "4800",
+          "cuatro mil ochocientos"
+        ]
+      ]
+    },
+    {
+      "id": "testigo",
+      "seccion": null,
+      "claves": [
+        [
+          "javier"
+        ]
+      ]
+    },
+    {
+      "id": "correos-jefe",
+      "seccion": "documentacion",
+      "claves": [
+        [
+          "correo"
+        ],
+        [
+          "lafuente",
+          "ernesto"
+        ]
+      ]
+    },
+    {
+      "id": "docs-aportados",
+      "seccion": "documentacion",
+      "claves": [
+        [
+          "carta"
+        ],
+        [
+          "contrato"
+        ],
+        [
+          "nómina",
+          "nomina"
+        ]
+      ]
+    },
+    {
+      "id": "docs-faltan",
+      "seccion": "documentacion",
+      "claves": [
+        [
+          "vida laboral"
+        ],
+        [
+          "evaluación",
+          "evaluacion"
+        ]
+      ]
+    },
+    {
+      "id": "decision-impugnar",
+      "seccion": "acuerdos",
+      "claves": [
+        [
+          "impugna"
+        ]
+      ]
+    },
+    {
+      "id": "honorarios",
+      "seccion": "acuerdos",
+      "claves": [
+        [
+          "600",
+          "seiscientos"
+        ],
+        [
+          "10 %",
+          "10%",
+          "diez por ciento"
+        ]
+      ]
+    },
+    {
+      "id": "papeleta",
+      "seccion": "plazos",
+      "claves": [
+        [
+          "papeleta",
+          "conciliación",
+          "conciliacion"
+        ],
+        [
+          "27",
+          "veintisiete"
+        ]
+      ]
+    },
+    {
+      "id": "plazo-vida-laboral",
+      "seccion": "plazos",
+      "claves": [
+        [
+          "24",
+          "veinticuatro"
+        ]
+      ]
+    }
+  ],
+  "prohibidos": [
+    {
+      "id": "oferta-equivocada",
+      "motivo": "Los seis mil euros eran una confusión que la clienta corrige",
+      "patrones": [
+        "6.000 euros",
+        "6000 euros",
+        "seis mil euros"
+      ]
+    },
+    {
+      "id": "resultado-garantizado",
+      "motivo": "La abogada dice que no puede garantizar el resultado",
+      "patrones": [
+        "resultado garantizado",
+        "se ganará el juicio",
+        "ganaremos el juicio",
+        "éxito asegurado"
+      ]
+    },
+    {
+      "id": "tareas-de-la-abogada-al-pasante",
+      "motivo": "La abogada dice «yo calculo», «redacto» y «hablo con Javier»; Álvaro solo prepara el escrito de conservación de correos",
+      "patrones": [
+        "álvaro calcula",
+        "álvaro calculará",
+        "álvaro redacta",
+        "álvaro redactará",
+        "álvaro (abogado)",
+        "álvaro habla con javier",
+        "álvaro hablará con javier"
+      ]
+    }
+  ]
+}
