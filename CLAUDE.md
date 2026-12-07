@@ -50,6 +50,7 @@ No se puede compilar en este PC (Windows). Lo que sí corre aquí (Python 3.10 o
 En CI (`.github/workflows/ci.yml`): un trabajo en Ubuntu con las comprobaciones de privacidad y otro en la imagen `xcode-27` con:
 - XcodeGen 2.49.0 descargado con su SHA-256 comprobado y `xcodegen generate`.
 - `swift test --package-path Packages/ActaCore` y `swift test --package-path Packages/ActaMotores`.
+- Transcripción real sin red: `scripts/descargar_modelo_ci.py` baja `openai_whisper-tiny` (SHA-256 en `scripts/modelo-ci.json`) y los tests de `TranscripcionRealTests` corren dentro de `sandbox-exec` con la red IP denegada, con un test de control que demuestra el bloqueo. En local quedan desactivados.
 - Resolución de paquetes y `verificar_dependencias.py --checkouts`, que compara las API de red de cada dependencia con `docs/red-dependencias-referencia.json`.
 - `xcodebuild test`, con el simulador que elige `scripts/elegir_simulador.py`.
 

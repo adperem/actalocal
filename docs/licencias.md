@@ -27,6 +27,7 @@ Las dependencias transitivas se listan al resolver por primera vez en CI y se a�
 |---|---|---|---|
 | Whisper de OpenAI (pesos) | | MIT | https://github.com/openai/whisper |
 | `argmaxinc/whisperkit-coreml` | `openai_whisper-large-v3-v20240930_626MB`, `..._turbo_632MB`, `openai_whisper-small_216MB`, `openai_whisper-medium` y otros | MIT | El README recomienda `large-v3-v20240930_626MB` para varios idiomas. Las variantes `distil-*` son solo para inglés: descartadas |
+| `openai_whisper-tiny` (solo CI) | 79 MB con el tokenizador de `openai/whisper-tiny` | MIT (pesos de OpenAI y conversión de Argmax) | Prueba de extremo a extremo en CI. No va en la app. Commits y SHA-256 en `scripts/modelo-ci.json` |
 | SpeechAnalyzer / SpeechTranscriber (Apple) | Lo descarga el sistema | Parte de iOS 26 | Admite español en local. Hay informes de que no está disponible en iPhone 11 |
 
 Precisión publicada en español (WER, menor es mejor). Artículo Whisper-LM sobre Common Voice 13: small 9,7 %, medium 6,4 %, large-v3 4,4 %. Ficha de un ajuste fino, sobre CV17: turbo 6,9 %. Son conjuntos distintos y no se comparan entre sí: por eso hacemos nuestra batería.
@@ -46,6 +47,11 @@ Soporte en mlx-swift-lm (carpeta `Libraries/MLXLLM/Models`): `Qwen35.swift`, `Ge
 Descartados:
 - Salamandra 7B instruct 2606: su ficha la declara para investigación y rechaza su idoneidad para un despliegue comercial.
 - Llama 3.2 3B: licencia comunitaria con política de uso, no Apache ni MIT.
+
+## Datos de prueba versionados
+| Datos | Licencia | Uso |
+|---|---|---|
+| Dos clips de FLEURS (`google/fleurs`, es_419, partición dev; ids en `Packages/ActaMotores/Tests/ActaMotoresTests/Fixtures/casos.json`), convertidos a PCM de 16 bits | CC BY 4.0 (atribución: Google, FLEURS) | Prueba de extremo a extremo en CI. No van en la app |
 
 ## Avisos que debe mostrar la app
 - Licencia Apache 2.0 y archivo NOTICE del modelo de lenguaje elegido.

@@ -1,0 +1,17 @@
+{
+  "origen": "FLEURS (google/fleurs), es_419, partición dev. Licencia CC BY 4.0. Convertido de float32 a PCM de 16 bits sin otros cambios.",
+  "casos": [
+    {
+      "audio": "fleurs-es-1.wav",
+      "fleursId": "10953383748233911445",
+      "duracion": 7.08,
+      "referencia": "El cristianismo ortodoxo es la religión mayoritaria en Moldavia."
+    },
+    {
+      "audio": "fleurs-es-2.wav",
+      "fleursId": "10922832216158917272",
+      "duracion": 7.14,
+      "referencia": "Tampoco estaba facultado para anular leyes fiscales o aranceles entre estados."
+    }
+  ]
+}

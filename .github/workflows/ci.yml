@@ -67,6 +67,27 @@ jobs:
       - name: Tests de ActaMotores (swift test)
         run: swift test --package-path Packages/ActaMotores
 
+      # Extremo a extremo con un modelo real (openai_whisper-tiny, SHA-256 comprobado). Los tests corren en
+      # sandbox-exec con las conexiones IP de salida denegadas: si WhisperKit intentara descargar algo
+      # (por ejemplo el tokenizador, amenaza T4 del modelo de amenazas), fallarían. El test de control
+      # "Red bloqueada" demuestra que la sandbox bloquea de verdad.
+      - name: Transcripción real sin red (modelo tiny)
+        run: |
+          set -o pipefail
+          MODELO=$(python3 -I scripts/descargar_modelo_ci.py --destino "$RUNNER_TEMP/modelos")
+          swift build --package-path Packages/ActaMotores --build-tests
+          cat > "$RUNNER_TEMP/sin-red.sb" <<'PERFIL'
+          (version 1)
+          (allow default)
+          (deny network-outbound (remote ip "*:*"))
+          PERFIL
+          ACTALOCAL_MODELO_CI="$MODELO" ACTALOCAL_SIN_RED=1 sandbox-exec -f "$RUNNER_TEMP/sin-red.sb" \
+            swift test --package-path Packages/ActaMotores --skip-build --filter "TranscripcionRealTests|RedBloqueadaTests" \
+            2>&1 | tee "$RUNNER_TEMP/extremo-a-extremo.log"
+          # Un test desactivado o saltado no debe dar el paso por bueno.
+          grep -q 'Test "Transcribe español con WhisperKit.*passed' "$RUNNER_TEMP/extremo-a-extremo.log"
+          grep -q 'Test "Una petición a internet falla dentro de la sandbox" passed' "$RUNNER_TEMP/extremo-a-extremo.log"
+
       - name: Resolver paquetes y comprobar dependencias
         run: |
           xcodebuild -resolvePackageDependencies -project ActaLocal.xcodeproj -scheme ActaLocal \

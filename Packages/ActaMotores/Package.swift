@@ -37,6 +37,9 @@ let package = Package(
                 .product(name: "ActaCore", package: "ActaCore"),
                 .product(name: "WhisperKit", package: "argmax-oss-swift"),
             ],
+            resources: [
+                .copy("Fixtures"),
+            ],
             swiftSettings: [
                 .swiftLanguageMode(.v6),
             ]
