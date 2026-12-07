@@ -172,6 +172,8 @@ def main() -> int:
             print(f"  {f}")
         return 1
     print(f"verificar_dependencias: correcto ({len(rutas)} Package.resolved, {total} paquetes resueltos)")
+    for ruta in rutas:
+        print(f"  revisado: {ruta.relative_to(RAIZ).as_posix() if ruta.is_relative_to(RAIZ) else ruta}")
     return 0
 
 
