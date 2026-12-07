@@ -1,0 +1,15 @@
+{
+  "argmax-oss-swift": [
+    "Sources/ArgmaxCore/External/Hub/Downloader.swift",
+    "Sources/ArgmaxCore/External/Hub/HubApi.swift",
+    "Sources/ArgmaxCore/HubWrapper.swift",
+    "Sources/ArgmaxCore/ModelDownloader.swift",
+    "Sources/TTSKit/Qwen3TTS/Qwen3Config.swift",
+    "Sources/TTSKit/TTSKit.swift",
+    "Sources/WhisperKit/Core/WhisperKit.swift"
+  ],
+  "swift-argument-parser": [
+    "Sources/ArgumentParser/Utilities/StringExtensions.swift",
+    "Tools/changelog-authors/ChangelogAuthors.swift"
+  ]
+}

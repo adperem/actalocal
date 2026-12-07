@@ -7,6 +7,8 @@
 DerivedData/
 .build/
 .swiftpm/
+# Package.resolved se regenera en CI y lo vigila la lista blanca (docs/dependencias-permitidas.json)
+Packages/**/Package.resolved
 *.xcresult
 xcuserdata/
 

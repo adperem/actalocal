@@ -5,7 +5,8 @@ Comprobado en la web el 2026-12-06. Repetir la comprobación al subir de versió
 ## Dependencias de código (SwiftPM)
 | Paquete | Versión prevista | Licencia | Mantenimiento | Uso comercial | Fuente |
 |---|---|---|---|---|---|
-| argmax-oss-swift (WhisperKit) | 1.1.1 (8 oct) | MIT. El código de Hugging Face que incluye (Hub, Tokenizers) es Apache 2.0 | Activo. El repositorio `WhisperKit` sirve ya el de `argmax-oss-swift`. La 1.0 rompió la API | Sí | https://github.com/argmaxinc/argmax-oss-swift |
+| argmax-oss-swift (WhisperKit) | 1.1.1 (8 oct), commit `1bbc57cb7fe6410248a685b1c5a3c6d56adc2ed4`. En uso desde el Hito 1 | MIT (LICENSE comprobado en la etiqueta el 2026-12-07). El código de Hugging Face que incluye (Hub, Tokenizers) es Apache 2.0 | Activo. El repositorio `WhisperKit` sirve ya el de `argmax-oss-swift`. La 1.0 rompió la API | Sí | https://github.com/argmaxinc/argmax-oss-swift |
+| swift-argument-parser (transitiva de argmax-oss-swift) | 1.8.2, commit `6a52f3251125d74daf04fcbd5e6f08a75d074382` | Apache 2.0 con Runtime Library Exception | Activo (Apple) | Sí. Solo la usa la CLI de Argmax; la app no la enlaza | https://github.com/apple/swift-argument-parser |
 | mlx-swift-lm | 3.33.0 (17 nov) | MIT | Activo. La 3.x rompe la 2.x. Package.swift declara iOS 17. El producto `MLXFoundationModels` exige el SDK 27 y es un *trait* que se puede desactivar | Sí | https://github.com/ml-explore/mlx-swift-lm |
 | mlx-swift (dependencia de la anterior) | 0.33.0 | MIT (por confirmar al resolver) | Activo | Sí | https://github.com/ml-explore/mlx-swift |
 | GRDB.swift | 7.12.1 (30 nov) | MIT | Activo. iOS 13 o superior, Swift 6.1 o superior | Sí | https://github.com/groue/GRDB.swift |

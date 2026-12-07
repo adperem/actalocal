@@ -13,9 +13,17 @@
       "identidad": "argmax-oss-swift",
       "url": "https://github.com/argmaxinc/argmax-oss-swift",
       "version": "1.1.1",
-      "revision": null,
+      "revision": "1bbc57cb7fe6410248a685b1c5a3c6d56adc2ed4",
       "licencia": "MIT (incluye código Apache 2.0 de Hugging Face)",
-      "estado": "prevista para el Hito 1"
+      "estado": "en uso desde el Hito 1 (solo el producto WhisperKit)"
+    },
+    {
+      "identidad": "swift-argument-parser",
+      "url": "https://github.com/apple/swift-argument-parser",
+      "version": "1.8.2",
+      "revision": "6a52f3251125d74daf04fcbd5e6f08a75d074382",
+      "licencia": "Apache 2.0",
+      "estado": "transitiva de argmax-oss-swift (rango from: 1.3.0). Solo la usa su CLI; la app no la enlaza. Si sale una versión nueva, CI falla: revisar y actualizar aquí."
     },
     {
       "identidad": "mlx-swift-lm",

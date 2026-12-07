@@ -49,11 +49,11 @@ No se puede compilar en este PC (Windows). Lo que sí corre aquí (Python 3.10 o
 
 En CI (`.github/workflows/ci.yml`): un trabajo en Ubuntu con las comprobaciones de privacidad y otro en la imagen `xcode-27` con:
 - XcodeGen 2.49.0 descargado con su SHA-256 comprobado y `xcodegen generate`.
-- `swift test --package-path Packages/ActaCore`.
+- `swift test --package-path Packages/ActaCore` y `swift test --package-path Packages/ActaMotores`.
 - Resolución de paquetes y `verificar_dependencias.py --checkouts`, que compara las API de red de cada dependencia con `docs/red-dependencias-referencia.json`.
 - `xcodebuild test`, con el simulador que elige `scripts/elegir_simulador.py`.
 
-Las dependencias remotas se declaran en `project.yml` con `exactVersion`. El `Package.resolved` no se versiona porque vive dentro del `.xcodeproj` generado. La versión y la revisión las vigila la lista blanca.
+Las dependencias remotas se declaran con versión exacta: en `project.yml` (`exactVersion`) o en el `Package.swift` del paquete local que las usa (`exact:`). Los `Package.resolved` no se versionan (el de la app vive dentro del `.xcodeproj` generado). La lista blanca vigila la versión y la revisión de cada paquete, también de las transitivas, y `docs/red-dependencias-referencia.json` vigila sus archivos con API de red.
 
 ## Convenciones
 - Código, nombres de dominio y comentarios en español (`Grabacion`, `Transcripcion`, `Acta`, `Plantilla`). Los identificadores sin tildes ni eñes.

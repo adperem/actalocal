@@ -64,6 +64,9 @@ jobs:
       - name: Tests de ActaCore (swift test)
         run: swift test --package-path Packages/ActaCore
 
+      - name: Tests de ActaMotores (swift test)
+        run: swift test --package-path Packages/ActaMotores
+
       - name: Resolver paquetes y comprobar dependencias
         run: |
           xcodebuild -resolvePackageDependencies -project ActaLocal.xcodeproj -scheme ActaLocal \

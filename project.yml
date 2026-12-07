@@ -25,6 +25,8 @@ settings:
 packages:
   ActaCore:
     path: Packages/ActaCore
+  ActaMotores:
+    path: Packages/ActaMotores
 
 targets:
   ActaLocal:
@@ -37,6 +39,7 @@ targets:
           - "Resources/ActaLocal.entitlements"
     dependencies:
       - package: ActaCore
+      - package: ActaMotores
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.adperem.actalocal
