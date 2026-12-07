@@ -2,7 +2,7 @@
 
 App iOS de transcripción de audio y generación de actas 100 % locales, en español, para profesionales con confidencialidad estricta (abogados, psicólogos, periodistas, auditores). Nombre provisional.
 
-El contexto del proyecto (estado, sesiones, ADR) vive en el vault: `C:/Users/perez/Documents/GitHub/vault/proyectos/actalocal/`. Este archivo recoge lo que hace falta para trabajar en el código.
+El contexto del proyecto (estado, sesiones, ADR) vive en el vault personal de notas, en `proyectos/actalocal/`. Este archivo recoge lo que hace falta para trabajar en el código.
 
 ## Requisitos duros (no negociables)
 - Ningún audio ni texto sale del dispositivo. Sin telemetría, sin analytics, sin crash reporters de terceros, sin cuentas de usuario.
